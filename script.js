@@ -1,6 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
-  // Download CV
+ 
   const buttonButton = document.querySelector(".button");
   buttonButton.addEventListener("click", () => {
     const link = document.createElement("a");
@@ -9,16 +9,32 @@ document.addEventListener("DOMContentLoaded", () => {
     link.click();
   });
 
-  // Mobile Menu Toggle
+ 
   const menuBtn = document.querySelector(".menu-btn");
   const navLinks = document.querySelector(".nav-links");
   menuBtn.addEventListener("click", () => {
     navLinks.classList.toggle("show");
   });
 
-
+  
   const typewriter = document.getElementById("typewriter");
-  typewriter.textContent = "Fathima Risniya";
+
+  const fullName = "Pabasara Sewmini Rathnamalala";
+  let index = 0;
+  const speed = 100; 
+
+  typewriter.textContent = "";
+
+  function typeEffect() {
+    if (index < fullName.length) {
+      typewriter.textContent += fullName.charAt(index);
+      index++;
+      setTimeout(typeEffect, speed);
+    }
+  }
+
+  typeEffect();
+  
 
   
   const galleryImages = document.querySelectorAll(".gallery-images img");
