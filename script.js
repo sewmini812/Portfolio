@@ -5,7 +5,7 @@ document.addEventListener("DOMContentLoaded", () => {
   buttonButton.addEventListener("click", () => {
     const link = document.createElement("a");
     link.href = "mycv.pdf";
-    link.download = "Fathima_Risniya_CV.pdf";
+    link.download = "Pabasara_Sewmini_CV.pdf";
     link.click();
   });
 
